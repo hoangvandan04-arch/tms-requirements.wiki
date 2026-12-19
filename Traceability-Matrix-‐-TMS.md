@@ -1,10 +1,106 @@
-<html>
-<body>
-<!--StartFragment--><h1><span>Traceability Matrix - TMS</span></h1><h2><span>1. Mục đích</span></h2><p><span>Theo dõi mối liên kết giữa NEED, FEAT, UC và SUPL trong dự án TMS.</span></p><h2><span>2. Bảng truy vết yêu cầu</span></h2>
-NEED ID | FEAT ID | UC ID | SUPL ID | Status
--- | -- | -- | -- | --
-NEED-01 (#2) | FEAT-01 (#1) | UC-DK-01 (#11) | SUPL-P-01 (#12) | In Progress
 
-<h2><span>3. Mô tả liên kết</span></h2><ul><li><p><span>NEED-01: Sinh viên cần đăng ký môn học trực tuyến thuận tiện.</span></p></li><li><p><span>FEAT-01: Đăng ký môn học trực tuyến.</span></p></li><li><p><span>UC-DK-01: Sinh viên đăng ký môn học.</span></p></li><li><p><span>SUPL-P-01: Hiệu năng - phản hồi ≤ 2s với 5.000 CCU.</span></p></li></ul><h2><span>4. Kết luận</span></h2><p><span>Các yêu cầu được liên kết nhằm hỗ trợ truy vết từ nhu cầu ban đầu đến tính năng, Use Case và yêu cầu phi chức năng liên quan.</span></p><!--EndFragment-->
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traceability Matrix - TMS</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 20px;
+            color: #24292f;
+        }
+
+        h1, h2 {
+            border-bottom: 1px solid #d8dee4;
+            padding-bottom: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        th, td {
+            border: 1px solid #d0d7de;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background: #f6f8fa;
+        }
+
+        .status {
+            color: #1a7f37;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Traceability Matrix - TMS</h1>
+
+    <h2>1. Mục đích</h2>
+    <p>
+        Theo dõi mối liên kết giữa NEED, FEAT, UC và SUPL
+        trong dự án TMS.
+    </p>
+
+    <h2>2. Bảng truy vết yêu cầu</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>NEED ID</th>
+                <th>FEAT ID</th>
+                <th>UC ID</th>
+                <th>SUPL ID</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>NEED-01 (#2)</td>
+                <td>FEAT-01 (#1)</td>
+                <td>UC-DK-01 (#11)</td>
+                <td>SUPL-P-01 (#12)</td>
+                <td class="status">Ready</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>3. Mô tả liên kết</h2>
+    <ul>
+        <li>
+            <strong>NEED-01:</strong>
+            Sinh viên cần đăng ký môn học trực tuyến thuận tiện.
+        </li>
+        <li>
+            <strong>FEAT-01:</strong>
+            Đăng ký môn học trực tuyến.
+        </li>
+        <li>
+            <strong>UC-DK-01:</strong>
+            Sinh viên đăng ký môn học.
+        </li>
+        <li>
+            <strong>SUPL-P-01:</strong>
+            Hiệu năng - phản hồi ≤ 2s với 5.000 CCU.
+        </li>
+    </ul>
+
+    <h2>4. Kết luận</h2>
+    <p>
+        Các yêu cầu được liên kết nhằm hỗ trợ truy vết
+        từ nhu cầu ban đầu đến tính năng, Use Case
+        và yêu cầu phi chức năng liên quan.
+    </p>
+
 </body>
 </html>
